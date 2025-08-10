@@ -1,0 +1,17 @@
+{
+  "name": "hospital-management-system",
+  "version": "1.0.0",
+  "description": "Hospital Management System - Full Stack Application",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:frontend",
+    "backend": "cd backend && java -jar target/hospital-management-system-1.0.0.jar",
+    "frontend": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start:dev": "concurrently \"npm run backend\" \"npm run frontend\" --names \"BACKEND,FRONTEND\" --prefix-colors \"blue,green\"",
+    "dev": "npm run start:dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
